@@ -10,10 +10,7 @@ Named after the Pharos of Alexandria: a steady light that guides you through the
 
 ```
 omarchy theme install https://github.com/berrimi/omarchy-pharos-theme
-omarchy theme set pharos
 ```
-
-Or copy this folder to `~/.config/omarchy/themes/pharos` and run `omarchy theme set pharos`.
 
 ## Palette
 

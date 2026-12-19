@@ -6,6 +6,9 @@ A two-colour Omarchy 4.6 theme built for eye comfort and code readability.
 
 Named after the Pharos of Alexandria: a steady light that guides you through the dark.
 
+![preview.png](preview.png)
+
+
 ## Install
 
 ```

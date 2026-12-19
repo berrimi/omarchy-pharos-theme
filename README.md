@@ -61,8 +61,3 @@ and he ties up under the harbor lamp (4).
 
 **The thread.** The Pharos, the skiff and the moon appear in all four, and the beam keeps the same rhythm in every loop. There is only one amber in the theme, so the lamp,
 the boat's lantern, the town's windows and the moon are literally the same light: every light on this coast is the one the keeper lit.
-
-Stills are 3840x2160 PNG. Videos are 2560x1440, 24 fps, silent H.264 (BT.709). Each intro is 6 s and ends on its still;
-each loop is 8 s, starts on its still and repeats without a visible seam.
-
-`preview.png` is a rendered mock-up, not a screenshot. Replace it with a real one for the theme picker (1800x1012).

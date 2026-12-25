@@ -1,5 +1,7 @@
 # Pharos
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/pharos)
+
 A two-colour Omarchy 4.6 theme built for eye comfort and code readability.
 **Tide-black teal** for the surfaces, **lamp amber** for the ink. Every colour in `colors.toml`
 (and every pixel of the wallpapers) is one of those two hues, within 2.1° (OKLCH), varying only in lightness and chroma.

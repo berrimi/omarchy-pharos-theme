@@ -63,3 +63,7 @@ and he ties up under the harbor lamp (4).
 
 **The thread.** The Pharos, the skiff and the moon appear in all four, and the beam keeps the same rhythm in every loop. There is only one amber in the theme, so the lamp,
 the boat's lantern, the town's windows and the moon are literally the same light: every light on this coast is the one the keeper lit.
+
+---
+
+Licensed under the [MIT License](LICENSE).
